@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="{% static 'cart.css' %}">
+</head>
+<body>
+
+    <h1>Your Cart</h1>
+
+    <div class="cart-container">
+        <div class="cart-item">
+            {% if prod.image %}
+                <img src="{{ prod.image.url }}" alt="{{ prod.name }}">
+            {% else %}
+                <img src="{% static 'blank-profile-pic.png' %}" alt="No image available">
+            {% endif %}
+            <h4>{{ prod.name }}</h4>
+            <p>Price: ${{ prod.price }}</p>
+            <p>Description: {{ prod.description }}</p>
+        </div>
+    </div>
+
+    <a href="{% url 'catalog' prod.id %}" class="delete-btn">Delete Product</a>
+
+
+</body>
+</html>

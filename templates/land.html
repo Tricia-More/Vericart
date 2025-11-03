@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Catalog</title>
+    <link rel="stylesheet" href="{% static 'catalog.css' %}">
+</head>
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="catalog">
+        {% for product in products %}
+        <div class="product">
+            <img src="{{ product.image.url }}" alt="{{ product.name }}">
+            <h4>{{ product.name }}</h4>
+            <p>${{ product.price }}</p>
+            <h6><a href="{% url 'cart' product.id %}">Add to Cart</a></h6>
+            
+
+        </div>
+        {% empty %}
+        <p>No products available.</p>
+        {% endfor %}
+    </div>
+    
+</body>
+</html>

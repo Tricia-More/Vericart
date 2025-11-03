@@ -1,0 +1,111 @@
+/* Global Styles */
+/* Global Styles */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap');
+body {
+    font-family: 'Dancing Script', cursive;
+    background-image: linear-gradient(to right top, #98125e, #a34d8a, #ac78af, #b7a0cd, #cac6e3, #d8cfec, #e6d9f4, #f4e2fc, #ffceeb, #ffbbc7, #ffaf94, #fbaf5f);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#wrapper {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease-in-out;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    color: #98125E;
+    margin-bottom: 15px;
+}
+
+/* Form Inputs */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 6px auto;
+    border: 1px solid #d3d5d8;
+    border-radius: 8px;
+    background: #F5F6F9;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #98125E;
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(152, 18, 94, 0.3);
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #98125E, #FBAF5F);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0px 5px 15px rgba(152, 18, 94, 0.3);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #FBAF5F, #98125E);
+    transform: translateY(-2px);
+    box-shadow: 0px 8px 20px rgba(152, 18, 94, 0.4);
+}
+
+/* Checkbox */
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+}
+
+.checkbox input {
+    width: 18px;
+    height: 18px;
+    accent-color: #98125E;
+}
+
+/* Links */
+a {
+    color: #98125E;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #FBAF5F;
+}
+
+/* Error Messages */
+h5 {
+    color: #98125E;
+    font-size: 14px;
+    text-align: center;
+    margin-top: -5px;
+    font-weight: 600;
+}

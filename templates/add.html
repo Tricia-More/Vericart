@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product</title>
+    <link rel="stylesheet" href="{% static 'css/addtwo.css' %}">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Add New Product</h1>
+        <form method="POST">
+            {% csrf_token %}
+            {{form.as_P}}
+            <label for="name"> Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="description">Description:</label>
+            <input type="text" id="description" name="description" required>
+
+            <label for="price">Price:</label>
+            <input type="number" id="price" name="price" required>
+
+            <label for="quantity">Quantity:</label>
+            <input type="text" id="quantity" name="quantity" required>
+
+            <label for="ide">ide:</label>
+            <input type="text" id="ide" name="ide" required>
+            
+
+
+            <button type="submit" class="submit-btn" href="catalog">Add Product</button>
+        </form>
+    </div>
+</body>
+</html>
+
+
+
